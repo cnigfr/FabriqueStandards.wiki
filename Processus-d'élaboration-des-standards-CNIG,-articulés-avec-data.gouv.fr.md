@@ -8,9 +8,9 @@
 # Réalisation du standard
 * Rédaction du projet de standard
 * _(pré)référencement du modèle sur schema.data.gouv.fr_
-* Lorsque consensus au sein du GT => Appel à comment. public universel
+* Lorsque consensus au sein du GT => Appel à commentaires public universel
 * Prise en compte des commentaires et contributions
-* rédaction du projet de std et _réalisation du schéma JSON pour schema.data.gouv.fr_
+* rédaction du projet de standard et _réalisation du schéma JSON pour schema.data.gouv.fr_
 # Validation du standard
 * Projet de standard soumis à la validation de la Commission des Standards
 * Publication du standard CNIG et _publication du schéma sur schema.data.gouv.fr_
