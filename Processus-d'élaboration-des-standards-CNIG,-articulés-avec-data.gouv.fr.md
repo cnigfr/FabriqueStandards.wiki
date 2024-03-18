@@ -1,0 +1,17 @@
+# Initialisation des travaux
+Présentation des besoins en Commission Besoins & Usages
+Rédaction du mandat du groupe de travail CNIG
+Présentation du mandat pour validation de la Commission des Standards
+Validation de la Commission des Standards
+_Phase d’investigation sur schema.data.gouv.fr_
+Constitution et lancement du groupe de travail
+# Réalisation du standard
+Rédaction du projet de standard
+_(pré)référencement du modèle sur schema.data.gouv.fr_
+Lorsque consensus au sein du GT => Appel à comment. public universel
+Prise en compte des commentaires et contributions
+rédaction du projet de std et _réalisation du schéma JSON pour schema.data.gouv.fr_
+# Validation du standard
+Projet de standard soumis à la validation de la Commission des Standards
+Publication du standard CNIG et _publication du schéma sur schema.data.gouv.fr_
+Validation formelle en Conseil plénier du CNIG
