@@ -7,6 +7,8 @@
 * Constitution et lancement du groupe de travail
 # Réalisation du standard
 * Rédaction du projet de standard
+
+La rédaction du standard peut se faire en suivant le template disponible ici : https://github.com/cnigfr/FabriqueStandards/tree/main/StandardsDesStandards/template
 * _(pré)référencement du modèle sur schema.data.gouv.fr_
 * Lorsque consensus au sein du GT => Appel à commentaires public universel
 * Prise en compte des commentaires et contributions
