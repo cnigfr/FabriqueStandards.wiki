@@ -8,7 +8,7 @@
   * faire un appel à participation au GT / identifier les participants
   * constituer une liste de diffusion (mailing-list ou bien framalist)
   * créer le Github : https://github.com/cnigfr/schema-{thematique} _(contact : M. Lambois pour la création)_
-  * réunir le groupe de travail pour la réunion d'initialisation
+  * réunir le groupe de travail pour la réunion de lancement
 # Réalisation du standard
 * Rédaction du projet de standard
 La rédaction du standard peut se faire en suivant le template disponible ici : https://github.com/cnigfr/FabriqueStandards/tree/main/StandardsDesStandards/template
