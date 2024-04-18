@@ -5,6 +5,7 @@
 * Validation de la Commission des Standards
 * _Phase d’investigation sur schema.data.gouv.fr_
 * Constitution et lancement du groupe de travail
+  * faire un appel à participation au GT / identifier les participants
 # Réalisation du standard
 * Rédaction du projet de standard
 
