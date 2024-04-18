@@ -7,7 +7,7 @@
 * Constitution et lancement du groupe de travail
   * faire un appel à participation au GT / identifier les participants
   * constituer une liste de diffusion (mailing-list ou bien framalist)
-  * créer le Github : https://github.com/cnigfr/schema-{thematique} (contact : M. Lambois pour la création)
+  * créer le Github : https://github.com/cnigfr/schema-{thematique} _(contact : M. Lambois pour la création)_
   * réunir le groupe de travail pour une réunion d'initialisation
 # Réalisation du standard
 * Rédaction du projet de standard
