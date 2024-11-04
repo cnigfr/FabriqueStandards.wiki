@@ -58,8 +58,7 @@ L’appel à commentaire constitue la dernière phase de commentaire mais n’es
 Il est nécessaire d'apporter une réponse aux commentaires reçus. 
 * rédaction du projet de standard et _réalisation du schéma JSON pour schema.data.gouv.fr_
 # Réalisation du schéma pour schema.data.gouv.fr
-* Utiliser le [modèle de dépôt Github pour le dépôt Github du standard CNIG](https://github.com/cnigfr/cnig-template/tree/master)
-  - documentation : https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
+* Utiliser le [modèle de dépôt Github pour le dépôt Github du standard CNIG](https://github.com/cnigfr/cnig-template/tree/master), ([documentation](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template))
 # Validation du standard
 * Projet de standard soumis à la validation de la Commission des Standards
 - [ ] Déroulé de présentation -> à rédiger
